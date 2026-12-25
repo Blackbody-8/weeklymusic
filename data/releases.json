@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-25",
+    "label": "Week of December 19–25, 2026",
+    "albums": [
+      {
+        "artist": "Mike",
+        "title": "Hang in There, It Gets Worse"
+      },
+      {
+        "artist": "Man with a Mission",
+        "title": "The Circus"
+      },
+      {
+        "artist": "Manntra",
+        "title": "Wild Hunt"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "label": "Week of December 12–18, 2026",
     "albums": [
